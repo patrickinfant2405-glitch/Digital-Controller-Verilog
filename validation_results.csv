@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,Exhaustive binary truth table (16 combinations),"Only reset=0, enable=1, input_a=1, input_b=1 produces 1",Pending simulator run,NOT RUN,Capture simulator console and waveform
+V02,Reset priority: reset=1 and all other inputs=1,0 after rising clock edge,Pending simulator run,NOT RUN,Capture console and waveform
+V03,"Unknown input: reset=0, enable=1, input_a=X, input_b=1",X propagates to output_y,Pending simulator run,NOT RUN,Capture four-state simulator console
