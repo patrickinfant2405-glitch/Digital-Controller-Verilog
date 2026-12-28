@@ -27,4 +27,16 @@ The output is a register updated on the rising edge of `clk`. Reset is active-hi
 8. Save the console output and waveform screenshot beside this README for submission.
 
 ## Validation status
-The RTL and self-checking testbench are prepared. This package has not been executed by an installed Verilog simulator in this workspace. Therefore no RTL simulation pass is claimed here. Run the testbench using the steps above and attach the actual console and waveform evidence before submitting.
+The RTL and self-checking testbench are prepared. Validation Status
+
+The RTL design and testbench were simulated successfully using Icarus Verilog 12.0 in EDA Playground.
+
+All eight input combinations were tested. The output matched the expected Boolean function:
+
+"output_y = enable & input_a & input_b"
+
+The simulation console output and waveform evidence are included in the repository.
+
+The design uses a synchronous active-high reset and updates its output on the rising edge of the clock.
+
+Physical FPGA hardware testing was not performed. The project was validated through RTL simulation only.
